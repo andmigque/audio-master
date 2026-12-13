@@ -3,7 +3,8 @@
 This is an exemplar python repository: [exemplar-python](https://github.com/andmigque/exemplar-python).
 
 A skill to assist developers in delivering a WAV or MP3 at -13.9 LUFS integrated. 
-The code abstracts the process down to one static gain and nothing else. 
+
+The code in this skill abstracts the process of gain leveling a track down to a single python command.
 
 ## Skill
 
