@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# WAV and mp3
+*.wav
+*.mp3
+audio-master/*.mp3
+audio-master/*.wav
