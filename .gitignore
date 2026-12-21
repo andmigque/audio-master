@@ -225,5 +225,3 @@ __marimo__/
 # WAV and mp3
 *.wav
 *.mp3
-audio-master/*.mp3
-audio-master/*.wav

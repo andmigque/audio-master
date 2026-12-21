@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "audio-master",
+  "version": "0.1.0",
+  "description": "Level a WAV or MP3 to -13.9 LUFS integrated with a single gain adjustment. Check for clipping before and after rendering.",
+  "repository": "https://github.com/andmigque/audio-master",
+  "license": "GPL-3.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Audio Master",
+        "shortDescription": "Level WAV and MP3 audio",
+        "longDescription": "Measure a track’s integrated loudness and sample peak, then preview the required gain or render a new WAV or MP3 at -13.9 LUFS. Audio Master verifies the output and stops if it detects clipping. It preserves the original file and applies no compression or limiting.",
+        "category": "Creativity",
+        "defaultPrompt": [
+          "Master this track to -13.9 LUFS and return a WAV.",
+          "Check whether this track can reach -13.9 LUFS without clipping. Don’t render a file.",
+          "Level this track to -13.9 LUFS and return an MP3."
+        ]
+      }
+    }
+  }
+}
